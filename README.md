@@ -187,12 +187,6 @@ Hi, I'm Eduardo Cendejas. I design intelligent digital solutions combining AI, s
   <img src="https://raw.githubusercontent.com/ecendejaseu/ecendejaseu/output-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribuciones 3D con gráfica de araña · 3D contributions with radar chart" />
 </div>
 
-## 🔥 Lenguajes y actividad de código · Language & Coding Activity
-
-<!--START_SECTION:waka-->
-<div align="center"><sub>⏳ Esta sección se actualiza automáticamente con WakaTime. · <i>This section is updated automatically by WakaTime.</i></sub></div>
-<!--END_SECTION:waka-->
-
 <br/>
 
 <div align="center">
