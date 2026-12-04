@@ -58,7 +58,10 @@ import { Architect } from "@ecendejaseu/profile";
 
 new Architect({
   name: "Eduardo Antonio Cendejas Castro",
-  role: ["Intelligent Digital Solutions Architect", "Co-founder & Development Lead @ Age Technologies and ParanoIT"],
+  role: [
+    "Intelligent Digital Solutions Architect",
+    "Co-founder & Development Lead @ Age Technologies and ParanoIT",
+  ],
   company: "AGE Technologies",
   education: [
     "Ph.D. Computer Science · CIC-IPN",
