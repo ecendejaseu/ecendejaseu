@@ -1,0 +1,28 @@
+# Contribuciones en 3D con gráfica de araña (radar) · 3D contributions with radar chart
+name: Contribuciones 3D
+
+on:
+  schedule:
+    - cron: "17 7 * * *"   # diario · daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          # GH_PAT (opcional) permite contar tu actividad privada · GH_PAT (optional) includes private activity
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publicar SVG en la rama output-3d-contrib
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output-3d-contrib
+          build_dir: profile-3d-contrib
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

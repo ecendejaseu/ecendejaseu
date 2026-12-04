@@ -1,0 +1,24 @@
+# Tarjetas: contribuciones, lenguajes por repo y por commit, estadísticas y momentos del día
+# Cards: contributions, languages by repo and by commit, stats and commits by time of day
+name: Tarjetas de perfil
+
+on:
+  schedule:
+    - cron: "41 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          # Con GH_PAT las tarjetas incluyen repositorios privados · With GH_PAT the cards include private repos
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          UTC_OFFSET: -6
