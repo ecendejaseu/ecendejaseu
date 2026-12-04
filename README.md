@@ -157,10 +157,6 @@ Hi, I'm Eduardo Cendejas. I design intelligent digital solutions combining AI, s
 ## 📊 Actividad en GitHub · GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ecendejaseu&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff" width="100%" alt="Gráfica de contribuciones · Contribution graph" />
-</div>
-
-<div align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribuciones · Contributions" />
 </div>
 
