@@ -14,6 +14,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           # Con GH_PAT las tarjetas incluyen repositorios privados · With GH_PAT the cards include private repos
