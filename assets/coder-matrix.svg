@@ -1,0 +1,526 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" role="img" aria-label="Developer coding with Matrix rain">
+<defs><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4ade80" stop-opacity=".55"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect width="460" height="400" rx="18"/></clipPath><clipPath id="scr"><path d="M142,206 L262,206 L252,286 L136,286 Z"/></clipPath></defs>
+<style>text{font-family:'JetBrains Mono',Consolas,Menlo,'Hiragino Sans','Yu Gothic',monospace}.col{animation:fall linear infinite}@keyframes fall{from{transform:translateY(-420px)}to{transform:translateY(420px)}}.ln{animation:ln 2.8s steps(10,end) infinite;transform-box:fill-box;transform-origin:left}@keyframes ln{0%{transform:scaleX(0)}55%{transform:scaleX(1)}100%{transform:scaleX(1)}}.hand{animation:hand .35s ease-in-out infinite alternate}@keyframes hand{to{transform:translateY(-2px)}}.breath{animation:breath 4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}@keyframes breath{50%{transform:scaleY(1.015)}}.glow{animation:g 3s ease-in-out infinite}@keyframes g{50%{opacity:.6}}</style>
+<g clip-path="url(#frame)"><rect width="460" height="400" fill="#010a04"/>
+<g class="col" style="animation-duration:8.76s;animation-delay:-5.87s" opacity="0.64">
+<text x="6.4" y="0" font-size="13" fill="#22c55e" fill-opacity="0.06">サ</text>
+<text x="6.4" y="16" font-size="13" fill="#22c55e" fill-opacity="0.13">&gt;</text>
+<text x="6.4" y="32" font-size="13" fill="#22c55e" fill-opacity="0.19">C</text>
+<text x="6.4" y="48" font-size="13" fill="#22c55e" fill-opacity="0.25">ト</text>
+<text x="6.4" y="64" font-size="13" fill="#22c55e" fill-opacity="0.31">コ</text>
+<text x="6.4" y="80" font-size="13" fill="#22c55e" fill-opacity="0.38">D</text>
+<text x="6.4" y="96" font-size="13" fill="#22c55e" fill-opacity="0.44">+</text>
+<text x="6.4" y="112" font-size="13" fill="#22c55e" fill-opacity="0.50">シ</text>
+<text x="6.4" y="128" font-size="13" fill="#22c55e" fill-opacity="0.56">キ</text>
+<text x="6.4" y="144" font-size="13" fill="#22c55e" fill-opacity="0.63">ナ</text>
+<text x="6.4" y="160" font-size="13" fill="#22c55e" fill-opacity="0.69">{</text>
+<text x="6.4" y="176" font-size="13" fill="#22c55e" fill-opacity="0.75">&lt;</text>
+<text x="6.4" y="192" font-size="13" fill="#22c55e" fill-opacity="0.81">0</text>
+<text x="6.4" y="208" font-size="13" fill="#22c55e" fill-opacity="0.88">ト</text>
+<text x="6.4" y="224" font-size="13" fill="#22c55e" fill-opacity="0.94">B</text>
+<text x="6.4" y="240" font-size="13" fill="#d1fae5" fill-opacity="1.00">ア</text>
+</g>
+<g class="col" style="animation-duration:5.83s;animation-delay:-0.36s" opacity="0.78">
+<text x="23.9" y="0" font-size="13" fill="#22c55e" fill-opacity="0.08">ニ</text>
+<text x="23.9" y="16" font-size="13" fill="#22c55e" fill-opacity="0.17">1</text>
+<text x="23.9" y="32" font-size="13" fill="#22c55e" fill-opacity="0.25">カ</text>
+<text x="23.9" y="48" font-size="13" fill="#22c55e" fill-opacity="0.33">B</text>
+<text x="23.9" y="64" font-size="13" fill="#22c55e" fill-opacity="0.42">ト</text>
+<text x="23.9" y="80" font-size="13" fill="#22c55e" fill-opacity="0.50">A</text>
+<text x="23.9" y="96" font-size="13" fill="#22c55e" fill-opacity="0.58">ス</text>
+<text x="23.9" y="112" font-size="13" fill="#22c55e" fill-opacity="0.67">テ</text>
+<text x="23.9" y="128" font-size="13" fill="#22c55e" fill-opacity="0.75">1</text>
+<text x="23.9" y="144" font-size="13" fill="#22c55e" fill-opacity="0.83">ア</text>
+<text x="23.9" y="160" font-size="13" fill="#22c55e" fill-opacity="0.92">ネ</text>
+<text x="23.9" y="176" font-size="13" fill="#d1fae5" fill-opacity="1.00">ノ</text>
+</g>
+<g class="col" style="animation-duration:5.55s;animation-delay:-1.68s" opacity="0.82">
+<text x="40.0" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">ナ</text>
+<text x="40.0" y="18" font-size="15" fill="#22c55e" fill-opacity="0.11">ク</text>
+<text x="40.0" y="36" font-size="15" fill="#22c55e" fill-opacity="0.16">サ</text>
+<text x="40.0" y="54" font-size="15" fill="#22c55e" fill-opacity="0.21">シ</text>
+<text x="40.0" y="72" font-size="15" fill="#22c55e" fill-opacity="0.26">イ</text>
+<text x="40.0" y="90" font-size="15" fill="#22c55e" fill-opacity="0.32">/</text>
+<text x="40.0" y="108" font-size="15" fill="#22c55e" fill-opacity="0.37">{</text>
+<text x="40.0" y="126" font-size="15" fill="#22c55e" fill-opacity="0.42">}</text>
+<text x="40.0" y="144" font-size="15" fill="#22c55e" fill-opacity="0.47">F</text>
+<text x="40.0" y="162" font-size="15" fill="#22c55e" fill-opacity="0.53">イ</text>
+<text x="40.0" y="180" font-size="15" fill="#22c55e" fill-opacity="0.58">X</text>
+<text x="40.0" y="198" font-size="15" fill="#22c55e" fill-opacity="0.63">ツ</text>
+<text x="40.0" y="216" font-size="15" fill="#22c55e" fill-opacity="0.68">X</text>
+<text x="40.0" y="234" font-size="15" fill="#22c55e" fill-opacity="0.74">オ</text>
+<text x="40.0" y="252" font-size="15" fill="#22c55e" fill-opacity="0.79">ウ</text>
+<text x="40.0" y="270" font-size="15" fill="#22c55e" fill-opacity="0.84">0</text>
+<text x="40.0" y="288" font-size="15" fill="#22c55e" fill-opacity="0.89">ソ</text>
+<text x="40.0" y="306" font-size="15" fill="#22c55e" fill-opacity="0.95">ト</text>
+<text x="40.0" y="324" font-size="15" fill="#d1fae5" fill-opacity="1.00">&lt;</text>
+</g>
+<g class="col" style="animation-duration:8.10s;animation-delay:-7.57s" opacity="0.74">
+<text x="60.1" y="0" font-size="13" fill="#22c55e" fill-opacity="0.08">キ</text>
+<text x="60.1" y="16" font-size="13" fill="#22c55e" fill-opacity="0.17">ニ</text>
+<text x="60.1" y="32" font-size="13" fill="#22c55e" fill-opacity="0.25">A</text>
+<text x="60.1" y="48" font-size="13" fill="#22c55e" fill-opacity="0.33">エ</text>
+<text x="60.1" y="64" font-size="13" fill="#22c55e" fill-opacity="0.42">Z</text>
+<text x="60.1" y="80" font-size="13" fill="#22c55e" fill-opacity="0.50">ネ</text>
+<text x="60.1" y="96" font-size="13" fill="#22c55e" fill-opacity="0.58">F</text>
+<text x="60.1" y="112" font-size="13" fill="#22c55e" fill-opacity="0.67">ツ</text>
+<text x="60.1" y="128" font-size="13" fill="#22c55e" fill-opacity="0.75">ノ</text>
+<text x="60.1" y="144" font-size="13" fill="#22c55e" fill-opacity="0.83">セ</text>
+<text x="60.1" y="160" font-size="13" fill="#22c55e" fill-opacity="0.92">ノ</text>
+<text x="60.1" y="176" font-size="13" fill="#d1fae5" fill-opacity="1.00">ス</text>
+</g>
+<g class="col" style="animation-duration:6.75s;animation-delay:-5.69s" opacity="0.90">
+<text x="76.9" y="0" font-size="15" fill="#22c55e" fill-opacity="0.07">E</text>
+<text x="76.9" y="18" font-size="15" fill="#22c55e" fill-opacity="0.13">ツ</text>
+<text x="76.9" y="36" font-size="15" fill="#22c55e" fill-opacity="0.20">ヌ</text>
+<text x="76.9" y="54" font-size="15" fill="#22c55e" fill-opacity="0.27">シ</text>
+<text x="76.9" y="72" font-size="15" fill="#22c55e" fill-opacity="0.33">ウ</text>
+<text x="76.9" y="90" font-size="15" fill="#22c55e" fill-opacity="0.40">}</text>
+<text x="76.9" y="108" font-size="15" fill="#22c55e" fill-opacity="0.47">ス</text>
+<text x="76.9" y="126" font-size="15" fill="#22c55e" fill-opacity="0.53">#</text>
+<text x="76.9" y="144" font-size="15" fill="#22c55e" fill-opacity="0.60">E</text>
+<text x="76.9" y="162" font-size="15" fill="#22c55e" fill-opacity="0.67">ウ</text>
+<text x="76.9" y="180" font-size="15" fill="#22c55e" fill-opacity="0.73">ト</text>
+<text x="76.9" y="198" font-size="15" fill="#22c55e" fill-opacity="0.80">A</text>
+<text x="76.9" y="216" font-size="15" fill="#22c55e" fill-opacity="0.87">エ</text>
+<text x="76.9" y="234" font-size="15" fill="#22c55e" fill-opacity="0.93">Y</text>
+<text x="76.9" y="252" font-size="15" fill="#d1fae5" fill-opacity="1.00">キ</text>
+</g>
+<g class="col" style="animation-duration:5.62s;animation-delay:-2.32s" opacity="0.71">
+<text x="94.3" y="0" font-size="13" fill="#22c55e" fill-opacity="0.05">セ</text>
+<text x="94.3" y="16" font-size="13" fill="#22c55e" fill-opacity="0.11">ク</text>
+<text x="94.3" y="32" font-size="13" fill="#22c55e" fill-opacity="0.16">&gt;</text>
+<text x="94.3" y="48" font-size="13" fill="#22c55e" fill-opacity="0.21">D</text>
+<text x="94.3" y="64" font-size="13" fill="#22c55e" fill-opacity="0.26">ス</text>
+<text x="94.3" y="80" font-size="13" fill="#22c55e" fill-opacity="0.32">#</text>
+<text x="94.3" y="96" font-size="13" fill="#22c55e" fill-opacity="0.37">タ</text>
+<text x="94.3" y="112" font-size="13" fill="#22c55e" fill-opacity="0.42">エ</text>
+<text x="94.3" y="128" font-size="13" fill="#22c55e" fill-opacity="0.47">C</text>
+<text x="94.3" y="144" font-size="13" fill="#22c55e" fill-opacity="0.53">ソ</text>
+<text x="94.3" y="160" font-size="13" fill="#22c55e" fill-opacity="0.58">0</text>
+<text x="94.3" y="176" font-size="13" fill="#22c55e" fill-opacity="0.63">+</text>
+<text x="94.3" y="192" font-size="13" fill="#22c55e" fill-opacity="0.68">&gt;</text>
+<text x="94.3" y="208" font-size="13" fill="#22c55e" fill-opacity="0.74">D</text>
+<text x="94.3" y="224" font-size="13" fill="#22c55e" fill-opacity="0.79">E</text>
+<text x="94.3" y="240" font-size="13" fill="#22c55e" fill-opacity="0.84">ク</text>
+<text x="94.3" y="256" font-size="13" fill="#22c55e" fill-opacity="0.89">&lt;</text>
+<text x="94.3" y="272" font-size="13" fill="#22c55e" fill-opacity="0.95">ナ</text>
+<text x="94.3" y="288" font-size="13" fill="#d1fae5" fill-opacity="1.00">キ</text>
+</g>
+<g class="col" style="animation-duration:8.04s;animation-delay:-2.34s" opacity="0.54">
+<text x="109.2" y="0" font-size="13" fill="#22c55e" fill-opacity="0.05">1</text>
+<text x="109.2" y="16" font-size="13" fill="#22c55e" fill-opacity="0.11">ク</text>
+<text x="109.2" y="32" font-size="13" fill="#22c55e" fill-opacity="0.16">Z</text>
+<text x="109.2" y="48" font-size="13" fill="#22c55e" fill-opacity="0.21">ネ</text>
+<text x="109.2" y="64" font-size="13" fill="#22c55e" fill-opacity="0.26">Z</text>
+<text x="109.2" y="80" font-size="13" fill="#22c55e" fill-opacity="0.32">カ</text>
+<text x="109.2" y="96" font-size="13" fill="#22c55e" fill-opacity="0.37">カ</text>
+<text x="109.2" y="112" font-size="13" fill="#22c55e" fill-opacity="0.42">ネ</text>
+<text x="109.2" y="128" font-size="13" fill="#22c55e" fill-opacity="0.47">シ</text>
+<text x="109.2" y="144" font-size="13" fill="#22c55e" fill-opacity="0.53">タ</text>
+<text x="109.2" y="160" font-size="13" fill="#22c55e" fill-opacity="0.58">ツ</text>
+<text x="109.2" y="176" font-size="13" fill="#22c55e" fill-opacity="0.63">チ</text>
+<text x="109.2" y="192" font-size="13" fill="#22c55e" fill-opacity="0.68">{</text>
+<text x="109.2" y="208" font-size="13" fill="#22c55e" fill-opacity="0.74">タ</text>
+<text x="109.2" y="224" font-size="13" fill="#22c55e" fill-opacity="0.79">セ</text>
+<text x="109.2" y="240" font-size="13" fill="#22c55e" fill-opacity="0.84">E</text>
+<text x="109.2" y="256" font-size="13" fill="#22c55e" fill-opacity="0.89">ス</text>
+<text x="109.2" y="272" font-size="13" fill="#22c55e" fill-opacity="0.95">ナ</text>
+<text x="109.2" y="288" font-size="13" fill="#d1fae5" fill-opacity="1.00">&lt;</text>
+</g>
+<g class="col" style="animation-duration:5.68s;animation-delay:-1.85s" opacity="0.53">
+<text x="128.7" y="0" font-size="13" fill="#22c55e" fill-opacity="0.06">{</text>
+<text x="128.7" y="16" font-size="13" fill="#22c55e" fill-opacity="0.11">ク</text>
+<text x="128.7" y="32" font-size="13" fill="#22c55e" fill-opacity="0.17">カ</text>
+<text x="128.7" y="48" font-size="13" fill="#22c55e" fill-opacity="0.22">}</text>
+<text x="128.7" y="64" font-size="13" fill="#22c55e" fill-opacity="0.28">ス</text>
+<text x="128.7" y="80" font-size="13" fill="#22c55e" fill-opacity="0.33">エ</text>
+<text x="128.7" y="96" font-size="13" fill="#22c55e" fill-opacity="0.39">ス</text>
+<text x="128.7" y="112" font-size="13" fill="#22c55e" fill-opacity="0.44">1</text>
+<text x="128.7" y="128" font-size="13" fill="#22c55e" fill-opacity="0.50">ネ</text>
+<text x="128.7" y="144" font-size="13" fill="#22c55e" fill-opacity="0.56">ク</text>
+<text x="128.7" y="160" font-size="13" fill="#22c55e" fill-opacity="0.61">ト</text>
+<text x="128.7" y="176" font-size="13" fill="#22c55e" fill-opacity="0.67">タ</text>
+<text x="128.7" y="192" font-size="13" fill="#22c55e" fill-opacity="0.72">=</text>
+<text x="128.7" y="208" font-size="13" fill="#22c55e" fill-opacity="0.78">F</text>
+<text x="128.7" y="224" font-size="13" fill="#22c55e" fill-opacity="0.83">A</text>
+<text x="128.7" y="240" font-size="13" fill="#22c55e" fill-opacity="0.89">ツ</text>
+<text x="128.7" y="256" font-size="13" fill="#22c55e" fill-opacity="0.94">オ</text>
+<text x="128.7" y="272" font-size="13" fill="#d1fae5" fill-opacity="1.00">D</text>
+</g>
+<g class="col" style="animation-duration:8.97s;animation-delay:-4.04s" opacity="0.69">
+<text x="146.1" y="0" font-size="13" fill="#22c55e" fill-opacity="0.05">A</text>
+<text x="146.1" y="16" font-size="13" fill="#22c55e" fill-opacity="0.10">ク</text>
+<text x="146.1" y="32" font-size="13" fill="#22c55e" fill-opacity="0.14">タ</text>
+<text x="146.1" y="48" font-size="13" fill="#22c55e" fill-opacity="0.19">ヌ</text>
+<text x="146.1" y="64" font-size="13" fill="#22c55e" fill-opacity="0.24">Z</text>
+<text x="146.1" y="80" font-size="13" fill="#22c55e" fill-opacity="0.29">ナ</text>
+<text x="146.1" y="96" font-size="13" fill="#22c55e" fill-opacity="0.33">C</text>
+<text x="146.1" y="112" font-size="13" fill="#22c55e" fill-opacity="0.38">B</text>
+<text x="146.1" y="128" font-size="13" fill="#22c55e" fill-opacity="0.43">+</text>
+<text x="146.1" y="144" font-size="13" fill="#22c55e" fill-opacity="0.48">ア</text>
+<text x="146.1" y="160" font-size="13" fill="#22c55e" fill-opacity="0.52">イ</text>
+<text x="146.1" y="176" font-size="13" fill="#22c55e" fill-opacity="0.57">カ</text>
+<text x="146.1" y="192" font-size="13" fill="#22c55e" fill-opacity="0.62">ナ</text>
+<text x="146.1" y="208" font-size="13" fill="#22c55e" fill-opacity="0.67">{</text>
+<text x="146.1" y="224" font-size="13" fill="#22c55e" fill-opacity="0.71">*</text>
+<text x="146.1" y="240" font-size="13" fill="#22c55e" fill-opacity="0.76">Z</text>
+<text x="146.1" y="256" font-size="13" fill="#22c55e" fill-opacity="0.81">A</text>
+<text x="146.1" y="272" font-size="13" fill="#22c55e" fill-opacity="0.86">&gt;</text>
+<text x="146.1" y="288" font-size="13" fill="#22c55e" fill-opacity="0.90">B</text>
+<text x="146.1" y="304" font-size="13" fill="#22c55e" fill-opacity="0.95">C</text>
+<text x="146.1" y="320" font-size="13" fill="#d1fae5" fill-opacity="1.00">ノ</text>
+</g>
+<g class="col" style="animation-duration:8.89s;animation-delay:-6.06s" opacity="0.87">
+<text x="162.9" y="0" font-size="14" fill="#22c55e" fill-opacity="0.06">&gt;</text>
+<text x="162.9" y="17" font-size="14" fill="#22c55e" fill-opacity="0.13">ス</text>
+<text x="162.9" y="34" font-size="14" fill="#22c55e" fill-opacity="0.19">C</text>
+<text x="162.9" y="51" font-size="14" fill="#22c55e" fill-opacity="0.25">オ</text>
+<text x="162.9" y="68" font-size="14" fill="#22c55e" fill-opacity="0.31">ソ</text>
+<text x="162.9" y="85" font-size="14" fill="#22c55e" fill-opacity="0.38">0</text>
+<text x="162.9" y="102" font-size="14" fill="#22c55e" fill-opacity="0.44">イ</text>
+<text x="162.9" y="119" font-size="14" fill="#22c55e" fill-opacity="0.50">/</text>
+<text x="162.9" y="136" font-size="14" fill="#22c55e" fill-opacity="0.56">=</text>
+<text x="162.9" y="153" font-size="14" fill="#22c55e" fill-opacity="0.63">Y</text>
+<text x="162.9" y="170" font-size="14" fill="#22c55e" fill-opacity="0.69">D</text>
+<text x="162.9" y="187" font-size="14" fill="#22c55e" fill-opacity="0.75">テ</text>
+<text x="162.9" y="204" font-size="14" fill="#22c55e" fill-opacity="0.81">}</text>
+<text x="162.9" y="221" font-size="14" fill="#22c55e" fill-opacity="0.88">オ</text>
+<text x="162.9" y="238" font-size="14" fill="#22c55e" fill-opacity="0.94">サ</text>
+<text x="162.9" y="255" font-size="14" fill="#d1fae5" fill-opacity="1.00">オ</text>
+</g>
+<g class="col" style="animation-duration:6.70s;animation-delay:-3.81s" opacity="0.79">
+<text x="179.2" y="0" font-size="15" fill="#22c55e" fill-opacity="0.07">#</text>
+<text x="179.2" y="18" font-size="15" fill="#22c55e" fill-opacity="0.13">キ</text>
+<text x="179.2" y="36" font-size="15" fill="#22c55e" fill-opacity="0.20">/</text>
+<text x="179.2" y="54" font-size="15" fill="#22c55e" fill-opacity="0.27">ニ</text>
+<text x="179.2" y="72" font-size="15" fill="#22c55e" fill-opacity="0.33">ツ</text>
+<text x="179.2" y="90" font-size="15" fill="#22c55e" fill-opacity="0.40">ト</text>
+<text x="179.2" y="108" font-size="15" fill="#22c55e" fill-opacity="0.47">テ</text>
+<text x="179.2" y="126" font-size="15" fill="#22c55e" fill-opacity="0.53">ツ</text>
+<text x="179.2" y="144" font-size="15" fill="#22c55e" fill-opacity="0.60">ス</text>
+<text x="179.2" y="162" font-size="15" fill="#22c55e" fill-opacity="0.67">シ</text>
+<text x="179.2" y="180" font-size="15" fill="#22c55e" fill-opacity="0.73">オ</text>
+<text x="179.2" y="198" font-size="15" fill="#22c55e" fill-opacity="0.80">ナ</text>
+<text x="179.2" y="216" font-size="15" fill="#22c55e" fill-opacity="0.87">サ</text>
+<text x="179.2" y="234" font-size="15" fill="#22c55e" fill-opacity="0.93">ニ</text>
+<text x="179.2" y="252" font-size="15" fill="#d1fae5" fill-opacity="1.00">ヌ</text>
+</g>
+<g class="col" style="animation-duration:5.17s;animation-delay:-0.02s" opacity="0.87">
+<text x="199.1" y="0" font-size="13" fill="#22c55e" fill-opacity="0.06">イ</text>
+<text x="199.1" y="16" font-size="13" fill="#22c55e" fill-opacity="0.13">D</text>
+<text x="199.1" y="32" font-size="13" fill="#22c55e" fill-opacity="0.19">ツ</text>
+<text x="199.1" y="48" font-size="13" fill="#22c55e" fill-opacity="0.25">ナ</text>
+<text x="199.1" y="64" font-size="13" fill="#22c55e" fill-opacity="0.31">ウ</text>
+<text x="199.1" y="80" font-size="13" fill="#22c55e" fill-opacity="0.38">A</text>
+<text x="199.1" y="96" font-size="13" fill="#22c55e" fill-opacity="0.44">ア</text>
+<text x="199.1" y="112" font-size="13" fill="#22c55e" fill-opacity="0.50">ソ</text>
+<text x="199.1" y="128" font-size="13" fill="#22c55e" fill-opacity="0.56">ケ</text>
+<text x="199.1" y="144" font-size="13" fill="#22c55e" fill-opacity="0.63">}</text>
+<text x="199.1" y="160" font-size="13" fill="#22c55e" fill-opacity="0.69">ネ</text>
+<text x="199.1" y="176" font-size="13" fill="#22c55e" fill-opacity="0.75">ウ</text>
+<text x="199.1" y="192" font-size="13" fill="#22c55e" fill-opacity="0.81">Y</text>
+<text x="199.1" y="208" font-size="13" fill="#22c55e" fill-opacity="0.88">+</text>
+<text x="199.1" y="224" font-size="13" fill="#22c55e" fill-opacity="0.94">/</text>
+<text x="199.1" y="240" font-size="13" fill="#d1fae5" fill-opacity="1.00">#</text>
+</g>
+<g class="col" style="animation-duration:7.14s;animation-delay:-1.26s" opacity="0.40">
+<text x="216.2" y="0" font-size="13" fill="#22c55e" fill-opacity="0.05">ア</text>
+<text x="216.2" y="16" font-size="13" fill="#22c55e" fill-opacity="0.10">コ</text>
+<text x="216.2" y="32" font-size="13" fill="#22c55e" fill-opacity="0.15">{</text>
+<text x="216.2" y="48" font-size="13" fill="#22c55e" fill-opacity="0.20">{</text>
+<text x="216.2" y="64" font-size="13" fill="#22c55e" fill-opacity="0.25">ネ</text>
+<text x="216.2" y="80" font-size="13" fill="#22c55e" fill-opacity="0.30">Y</text>
+<text x="216.2" y="96" font-size="13" fill="#22c55e" fill-opacity="0.35">0</text>
+<text x="216.2" y="112" font-size="13" fill="#22c55e" fill-opacity="0.40">タ</text>
+<text x="216.2" y="128" font-size="13" fill="#22c55e" fill-opacity="0.45">セ</text>
+<text x="216.2" y="144" font-size="13" fill="#22c55e" fill-opacity="0.50">サ</text>
+<text x="216.2" y="160" font-size="13" fill="#22c55e" fill-opacity="0.55">B</text>
+<text x="216.2" y="176" font-size="13" fill="#22c55e" fill-opacity="0.60">ヌ</text>
+<text x="216.2" y="192" font-size="13" fill="#22c55e" fill-opacity="0.65">ク</text>
+<text x="216.2" y="208" font-size="13" fill="#22c55e" fill-opacity="0.70">X</text>
+<text x="216.2" y="224" font-size="13" fill="#22c55e" fill-opacity="0.75">X</text>
+<text x="216.2" y="240" font-size="13" fill="#22c55e" fill-opacity="0.80">コ</text>
+<text x="216.2" y="256" font-size="13" fill="#22c55e" fill-opacity="0.85">ニ</text>
+<text x="216.2" y="272" font-size="13" fill="#22c55e" fill-opacity="0.90">C</text>
+<text x="216.2" y="288" font-size="13" fill="#22c55e" fill-opacity="0.95">X</text>
+<text x="216.2" y="304" font-size="13" fill="#d1fae5" fill-opacity="1.00">{</text>
+</g>
+<g class="col" style="animation-duration:6.06s;animation-delay:-2.99s" opacity="0.65">
+<text x="233.8" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">{</text>
+<text x="233.8" y="18" font-size="15" fill="#22c55e" fill-opacity="0.10">ヌ</text>
+<text x="233.8" y="36" font-size="15" fill="#22c55e" fill-opacity="0.15">ヌ</text>
+<text x="233.8" y="54" font-size="15" fill="#22c55e" fill-opacity="0.20">Y</text>
+<text x="233.8" y="72" font-size="15" fill="#22c55e" fill-opacity="0.25">Z</text>
+<text x="233.8" y="90" font-size="15" fill="#22c55e" fill-opacity="0.30">*</text>
+<text x="233.8" y="108" font-size="15" fill="#22c55e" fill-opacity="0.35">シ</text>
+<text x="233.8" y="126" font-size="15" fill="#22c55e" fill-opacity="0.40">&gt;</text>
+<text x="233.8" y="144" font-size="15" fill="#22c55e" fill-opacity="0.45">{</text>
+<text x="233.8" y="162" font-size="15" fill="#22c55e" fill-opacity="0.50">C</text>
+<text x="233.8" y="180" font-size="15" fill="#22c55e" fill-opacity="0.55">タ</text>
+<text x="233.8" y="198" font-size="15" fill="#22c55e" fill-opacity="0.60">D</text>
+<text x="233.8" y="216" font-size="15" fill="#22c55e" fill-opacity="0.65">ス</text>
+<text x="233.8" y="234" font-size="15" fill="#22c55e" fill-opacity="0.70">D</text>
+<text x="233.8" y="252" font-size="15" fill="#22c55e" fill-opacity="0.75">チ</text>
+<text x="233.8" y="270" font-size="15" fill="#22c55e" fill-opacity="0.80">セ</text>
+<text x="233.8" y="288" font-size="15" fill="#22c55e" fill-opacity="0.85">ニ</text>
+<text x="233.8" y="306" font-size="15" fill="#22c55e" fill-opacity="0.90">B</text>
+<text x="233.8" y="324" font-size="15" fill="#22c55e" fill-opacity="0.95">&lt;</text>
+<text x="233.8" y="342" font-size="15" fill="#d1fae5" fill-opacity="1.00">D</text>
+</g>
+<g class="col" style="animation-duration:5.93s;animation-delay:-5.70s" opacity="0.50">
+<text x="251.8" y="0" font-size="14" fill="#22c55e" fill-opacity="0.08">&gt;</text>
+<text x="251.8" y="17" font-size="14" fill="#22c55e" fill-opacity="0.15">*</text>
+<text x="251.8" y="34" font-size="14" fill="#22c55e" fill-opacity="0.23">+</text>
+<text x="251.8" y="51" font-size="14" fill="#22c55e" fill-opacity="0.31">=</text>
+<text x="251.8" y="68" font-size="14" fill="#22c55e" fill-opacity="0.38">キ</text>
+<text x="251.8" y="85" font-size="14" fill="#22c55e" fill-opacity="0.46">C</text>
+<text x="251.8" y="102" font-size="14" fill="#22c55e" fill-opacity="0.54">E</text>
+<text x="251.8" y="119" font-size="14" fill="#22c55e" fill-opacity="0.62">ヌ</text>
+<text x="251.8" y="136" font-size="14" fill="#22c55e" fill-opacity="0.69">ト</text>
+<text x="251.8" y="153" font-size="14" fill="#22c55e" fill-opacity="0.77">イ</text>
+<text x="251.8" y="170" font-size="14" fill="#22c55e" fill-opacity="0.85">ナ</text>
+<text x="251.8" y="187" font-size="14" fill="#22c55e" fill-opacity="0.92">E</text>
+<text x="251.8" y="204" font-size="14" fill="#d1fae5" fill-opacity="1.00">{</text>
+</g>
+<g class="col" style="animation-duration:7.58s;animation-delay:-5.44s" opacity="0.37">
+<text x="268.2" y="0" font-size="14" fill="#22c55e" fill-opacity="0.06">カ</text>
+<text x="268.2" y="17" font-size="14" fill="#22c55e" fill-opacity="0.13">ウ</text>
+<text x="268.2" y="34" font-size="14" fill="#22c55e" fill-opacity="0.19">エ</text>
+<text x="268.2" y="51" font-size="14" fill="#22c55e" fill-opacity="0.25">ソ</text>
+<text x="268.2" y="68" font-size="14" fill="#22c55e" fill-opacity="0.31">B</text>
+<text x="268.2" y="85" font-size="14" fill="#22c55e" fill-opacity="0.38">B</text>
+<text x="268.2" y="102" font-size="14" fill="#22c55e" fill-opacity="0.44">{</text>
+<text x="268.2" y="119" font-size="14" fill="#22c55e" fill-opacity="0.50">イ</text>
+<text x="268.2" y="136" font-size="14" fill="#22c55e" fill-opacity="0.56">1</text>
+<text x="268.2" y="153" font-size="14" fill="#22c55e" fill-opacity="0.63">サ</text>
+<text x="268.2" y="170" font-size="14" fill="#22c55e" fill-opacity="0.69">}</text>
+<text x="268.2" y="187" font-size="14" fill="#22c55e" fill-opacity="0.75">サ</text>
+<text x="268.2" y="204" font-size="14" fill="#22c55e" fill-opacity="0.81">C</text>
+<text x="268.2" y="221" font-size="14" fill="#22c55e" fill-opacity="0.88">&gt;</text>
+<text x="268.2" y="238" font-size="14" fill="#22c55e" fill-opacity="0.94">E</text>
+<text x="268.2" y="255" font-size="14" fill="#d1fae5" fill-opacity="1.00">D</text>
+</g>
+<g class="col" style="animation-duration:7.64s;animation-delay:-1.83s" opacity="0.50">
+<text x="285.4" y="0" font-size="14" fill="#22c55e" fill-opacity="0.08">コ</text>
+<text x="285.4" y="17" font-size="14" fill="#22c55e" fill-opacity="0.15">=</text>
+<text x="285.4" y="34" font-size="14" fill="#22c55e" fill-opacity="0.23">ニ</text>
+<text x="285.4" y="51" font-size="14" fill="#22c55e" fill-opacity="0.31">ト</text>
+<text x="285.4" y="68" font-size="14" fill="#22c55e" fill-opacity="0.38">ノ</text>
+<text x="285.4" y="85" font-size="14" fill="#22c55e" fill-opacity="0.46">ウ</text>
+<text x="285.4" y="102" font-size="14" fill="#22c55e" fill-opacity="0.54">#</text>
+<text x="285.4" y="119" font-size="14" fill="#22c55e" fill-opacity="0.62">}</text>
+<text x="285.4" y="136" font-size="14" fill="#22c55e" fill-opacity="0.69">F</text>
+<text x="285.4" y="153" font-size="14" fill="#22c55e" fill-opacity="0.77">エ</text>
+<text x="285.4" y="170" font-size="14" fill="#22c55e" fill-opacity="0.85">ア</text>
+<text x="285.4" y="187" font-size="14" fill="#22c55e" fill-opacity="0.92">1</text>
+<text x="285.4" y="204" font-size="14" fill="#d1fae5" fill-opacity="1.00">セ</text>
+</g>
+<g class="col" style="animation-duration:9.45s;animation-delay:-5.49s" opacity="0.54">
+<text x="302.5" y="0" font-size="15" fill="#22c55e" fill-opacity="0.07">/</text>
+<text x="302.5" y="18" font-size="15" fill="#22c55e" fill-opacity="0.14">1</text>
+<text x="302.5" y="36" font-size="15" fill="#22c55e" fill-opacity="0.21">+</text>
+<text x="302.5" y="54" font-size="15" fill="#22c55e" fill-opacity="0.29">#</text>
+<text x="302.5" y="72" font-size="15" fill="#22c55e" fill-opacity="0.36">ソ</text>
+<text x="302.5" y="90" font-size="15" fill="#22c55e" fill-opacity="0.43">ク</text>
+<text x="302.5" y="108" font-size="15" fill="#22c55e" fill-opacity="0.50">#</text>
+<text x="302.5" y="126" font-size="15" fill="#22c55e" fill-opacity="0.57">ナ</text>
+<text x="302.5" y="144" font-size="15" fill="#22c55e" fill-opacity="0.64">オ</text>
+<text x="302.5" y="162" font-size="15" fill="#22c55e" fill-opacity="0.71">イ</text>
+<text x="302.5" y="180" font-size="15" fill="#22c55e" fill-opacity="0.79">*</text>
+<text x="302.5" y="198" font-size="15" fill="#22c55e" fill-opacity="0.86">ツ</text>
+<text x="302.5" y="216" font-size="15" fill="#22c55e" fill-opacity="0.93">D</text>
+<text x="302.5" y="234" font-size="15" fill="#d1fae5" fill-opacity="1.00">#</text>
+</g>
+<g class="col" style="animation-duration:5.38s;animation-delay:-0.78s" opacity="0.72">
+<text x="321.0" y="0" font-size="14" fill="#22c55e" fill-opacity="0.05">ク</text>
+<text x="321.0" y="17" font-size="14" fill="#22c55e" fill-opacity="0.09">*</text>
+<text x="321.0" y="34" font-size="14" fill="#22c55e" fill-opacity="0.14">ケ</text>
+<text x="321.0" y="51" font-size="14" fill="#22c55e" fill-opacity="0.18">オ</text>
+<text x="321.0" y="68" font-size="14" fill="#22c55e" fill-opacity="0.23">/</text>
+<text x="321.0" y="85" font-size="14" fill="#22c55e" fill-opacity="0.27">&lt;</text>
+<text x="321.0" y="102" font-size="14" fill="#22c55e" fill-opacity="0.32">ヌ</text>
+<text x="321.0" y="119" font-size="14" fill="#22c55e" fill-opacity="0.36">ク</text>
+<text x="321.0" y="136" font-size="14" fill="#22c55e" fill-opacity="0.41">F</text>
+<text x="321.0" y="153" font-size="14" fill="#22c55e" fill-opacity="0.45">ニ</text>
+<text x="321.0" y="170" font-size="14" fill="#22c55e" fill-opacity="0.50">+</text>
+<text x="321.0" y="187" font-size="14" fill="#22c55e" fill-opacity="0.55">ア</text>
+<text x="321.0" y="204" font-size="14" fill="#22c55e" fill-opacity="0.59">Y</text>
+<text x="321.0" y="221" font-size="14" fill="#22c55e" fill-opacity="0.64">ノ</text>
+<text x="321.0" y="238" font-size="14" fill="#22c55e" fill-opacity="0.68">サ</text>
+<text x="321.0" y="255" font-size="14" fill="#22c55e" fill-opacity="0.73">ア</text>
+<text x="321.0" y="272" font-size="14" fill="#22c55e" fill-opacity="0.77">ス</text>
+<text x="321.0" y="289" font-size="14" fill="#22c55e" fill-opacity="0.82">=</text>
+<text x="321.0" y="306" font-size="14" fill="#22c55e" fill-opacity="0.86">*</text>
+<text x="321.0" y="323" font-size="14" fill="#22c55e" fill-opacity="0.91">コ</text>
+<text x="321.0" y="340" font-size="14" fill="#22c55e" fill-opacity="0.95">C</text>
+<text x="321.0" y="357" font-size="14" fill="#d1fae5" fill-opacity="1.00">テ</text>
+</g>
+<g class="col" style="animation-duration:7.04s;animation-delay:-1.33s" opacity="0.40">
+<text x="337.2" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">オ</text>
+<text x="337.2" y="18" font-size="15" fill="#22c55e" fill-opacity="0.11">Z</text>
+<text x="337.2" y="36" font-size="15" fill="#22c55e" fill-opacity="0.16">ク</text>
+<text x="337.2" y="54" font-size="15" fill="#22c55e" fill-opacity="0.21">ト</text>
+<text x="337.2" y="72" font-size="15" fill="#22c55e" fill-opacity="0.26">ナ</text>
+<text x="337.2" y="90" font-size="15" fill="#22c55e" fill-opacity="0.32">&lt;</text>
+<text x="337.2" y="108" font-size="15" fill="#22c55e" fill-opacity="0.37">ト</text>
+<text x="337.2" y="126" font-size="15" fill="#22c55e" fill-opacity="0.42">{</text>
+<text x="337.2" y="144" font-size="15" fill="#22c55e" fill-opacity="0.47">カ</text>
+<text x="337.2" y="162" font-size="15" fill="#22c55e" fill-opacity="0.53">Z</text>
+<text x="337.2" y="180" font-size="15" fill="#22c55e" fill-opacity="0.58">B</text>
+<text x="337.2" y="198" font-size="15" fill="#22c55e" fill-opacity="0.63">セ</text>
+<text x="337.2" y="216" font-size="15" fill="#22c55e" fill-opacity="0.68">ク</text>
+<text x="337.2" y="234" font-size="15" fill="#22c55e" fill-opacity="0.74">ニ</text>
+<text x="337.2" y="252" font-size="15" fill="#22c55e" fill-opacity="0.79">*</text>
+<text x="337.2" y="270" font-size="15" fill="#22c55e" fill-opacity="0.84">テ</text>
+<text x="337.2" y="288" font-size="15" fill="#22c55e" fill-opacity="0.89">ト</text>
+<text x="337.2" y="306" font-size="15" fill="#22c55e" fill-opacity="0.95">コ</text>
+<text x="337.2" y="324" font-size="15" fill="#d1fae5" fill-opacity="1.00">ナ</text>
+</g>
+<g class="col" style="animation-duration:6.32s;animation-delay:-2.69s" opacity="0.63">
+<text x="354.1" y="0" font-size="13" fill="#22c55e" fill-opacity="0.05">1</text>
+<text x="354.1" y="16" font-size="13" fill="#22c55e" fill-opacity="0.10">/</text>
+<text x="354.1" y="32" font-size="13" fill="#22c55e" fill-opacity="0.14">ア</text>
+<text x="354.1" y="48" font-size="13" fill="#22c55e" fill-opacity="0.19">E</text>
+<text x="354.1" y="64" font-size="13" fill="#22c55e" fill-opacity="0.24">*</text>
+<text x="354.1" y="80" font-size="13" fill="#22c55e" fill-opacity="0.29">/</text>
+<text x="354.1" y="96" font-size="13" fill="#22c55e" fill-opacity="0.33">A</text>
+<text x="354.1" y="112" font-size="13" fill="#22c55e" fill-opacity="0.38">ア</text>
+<text x="354.1" y="128" font-size="13" fill="#22c55e" fill-opacity="0.43">ノ</text>
+<text x="354.1" y="144" font-size="13" fill="#22c55e" fill-opacity="0.48">ヌ</text>
+<text x="354.1" y="160" font-size="13" fill="#22c55e" fill-opacity="0.52">ト</text>
+<text x="354.1" y="176" font-size="13" fill="#22c55e" fill-opacity="0.57">ニ</text>
+<text x="354.1" y="192" font-size="13" fill="#22c55e" fill-opacity="0.62">ト</text>
+<text x="354.1" y="208" font-size="13" fill="#22c55e" fill-opacity="0.67">テ</text>
+<text x="354.1" y="224" font-size="13" fill="#22c55e" fill-opacity="0.71">ネ</text>
+<text x="354.1" y="240" font-size="13" fill="#22c55e" fill-opacity="0.76">0</text>
+<text x="354.1" y="256" font-size="13" fill="#22c55e" fill-opacity="0.81">}</text>
+<text x="354.1" y="272" font-size="13" fill="#22c55e" fill-opacity="0.86">0</text>
+<text x="354.1" y="288" font-size="13" fill="#22c55e" fill-opacity="0.90">}</text>
+<text x="354.1" y="304" font-size="13" fill="#22c55e" fill-opacity="0.95">キ</text>
+<text x="354.1" y="320" font-size="13" fill="#d1fae5" fill-opacity="1.00">ソ</text>
+</g>
+<g class="col" style="animation-duration:5.90s;animation-delay:-3.64s" opacity="0.60">
+<text x="374.4" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">ア</text>
+<text x="374.4" y="18" font-size="15" fill="#22c55e" fill-opacity="0.09">ネ</text>
+<text x="374.4" y="36" font-size="15" fill="#22c55e" fill-opacity="0.14">ナ</text>
+<text x="374.4" y="54" font-size="15" fill="#22c55e" fill-opacity="0.18">ツ</text>
+<text x="374.4" y="72" font-size="15" fill="#22c55e" fill-opacity="0.23">ト</text>
+<text x="374.4" y="90" font-size="15" fill="#22c55e" fill-opacity="0.27">+</text>
+<text x="374.4" y="108" font-size="15" fill="#22c55e" fill-opacity="0.32">エ</text>
+<text x="374.4" y="126" font-size="15" fill="#22c55e" fill-opacity="0.36">=</text>
+<text x="374.4" y="144" font-size="15" fill="#22c55e" fill-opacity="0.41">ノ</text>
+<text x="374.4" y="162" font-size="15" fill="#22c55e" fill-opacity="0.45">X</text>
+<text x="374.4" y="180" font-size="15" fill="#22c55e" fill-opacity="0.50">B</text>
+<text x="374.4" y="198" font-size="15" fill="#22c55e" fill-opacity="0.55">ト</text>
+<text x="374.4" y="216" font-size="15" fill="#22c55e" fill-opacity="0.59">0</text>
+<text x="374.4" y="234" font-size="15" fill="#22c55e" fill-opacity="0.64">E</text>
+<text x="374.4" y="252" font-size="15" fill="#22c55e" fill-opacity="0.68">ア</text>
+<text x="374.4" y="270" font-size="15" fill="#22c55e" fill-opacity="0.73">ニ</text>
+<text x="374.4" y="288" font-size="15" fill="#22c55e" fill-opacity="0.77">ト</text>
+<text x="374.4" y="306" font-size="15" fill="#22c55e" fill-opacity="0.82">{</text>
+<text x="374.4" y="324" font-size="15" fill="#22c55e" fill-opacity="0.86">ヌ</text>
+<text x="374.4" y="342" font-size="15" fill="#22c55e" fill-opacity="0.91">&lt;</text>
+<text x="374.4" y="360" font-size="15" fill="#22c55e" fill-opacity="0.95">C</text>
+<text x="374.4" y="378" font-size="15" fill="#d1fae5" fill-opacity="1.00">/</text>
+</g>
+<g class="col" style="animation-duration:9.34s;animation-delay:-7.58s" opacity="0.80">
+<text x="392.9" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">カ</text>
+<text x="392.9" y="18" font-size="15" fill="#22c55e" fill-opacity="0.09">ウ</text>
+<text x="392.9" y="36" font-size="15" fill="#22c55e" fill-opacity="0.14">Z</text>
+<text x="392.9" y="54" font-size="15" fill="#22c55e" fill-opacity="0.18">1</text>
+<text x="392.9" y="72" font-size="15" fill="#22c55e" fill-opacity="0.23">ナ</text>
+<text x="392.9" y="90" font-size="15" fill="#22c55e" fill-opacity="0.27">D</text>
+<text x="392.9" y="108" font-size="15" fill="#22c55e" fill-opacity="0.32">{</text>
+<text x="392.9" y="126" font-size="15" fill="#22c55e" fill-opacity="0.36">*</text>
+<text x="392.9" y="144" font-size="15" fill="#22c55e" fill-opacity="0.41">ス</text>
+<text x="392.9" y="162" font-size="15" fill="#22c55e" fill-opacity="0.45">B</text>
+<text x="392.9" y="180" font-size="15" fill="#22c55e" fill-opacity="0.50">テ</text>
+<text x="392.9" y="198" font-size="15" fill="#22c55e" fill-opacity="0.55">F</text>
+<text x="392.9" y="216" font-size="15" fill="#22c55e" fill-opacity="0.59">/</text>
+<text x="392.9" y="234" font-size="15" fill="#22c55e" fill-opacity="0.64">コ</text>
+<text x="392.9" y="252" font-size="15" fill="#22c55e" fill-opacity="0.68">カ</text>
+<text x="392.9" y="270" font-size="15" fill="#22c55e" fill-opacity="0.73">ソ</text>
+<text x="392.9" y="288" font-size="15" fill="#22c55e" fill-opacity="0.77">=</text>
+<text x="392.9" y="306" font-size="15" fill="#22c55e" fill-opacity="0.82">ア</text>
+<text x="392.9" y="324" font-size="15" fill="#22c55e" fill-opacity="0.86">オ</text>
+<text x="392.9" y="342" font-size="15" fill="#22c55e" fill-opacity="0.91">ケ</text>
+<text x="392.9" y="360" font-size="15" fill="#22c55e" fill-opacity="0.95">&lt;</text>
+<text x="392.9" y="378" font-size="15" fill="#d1fae5" fill-opacity="1.00">ソ</text>
+</g>
+<g class="col" style="animation-duration:6.55s;animation-delay:-5.19s" opacity="0.36">
+<text x="409.0" y="0" font-size="15" fill="#22c55e" fill-opacity="0.05">{</text>
+<text x="409.0" y="18" font-size="15" fill="#22c55e" fill-opacity="0.09">D</text>
+<text x="409.0" y="36" font-size="15" fill="#22c55e" fill-opacity="0.14">コ</text>
+<text x="409.0" y="54" font-size="15" fill="#22c55e" fill-opacity="0.18">ノ</text>
+<text x="409.0" y="72" font-size="15" fill="#22c55e" fill-opacity="0.23">E</text>
+<text x="409.0" y="90" font-size="15" fill="#22c55e" fill-opacity="0.27">ト</text>
+<text x="409.0" y="108" font-size="15" fill="#22c55e" fill-opacity="0.32">タ</text>
+<text x="409.0" y="126" font-size="15" fill="#22c55e" fill-opacity="0.36">B</text>
+<text x="409.0" y="144" font-size="15" fill="#22c55e" fill-opacity="0.41">&gt;</text>
+<text x="409.0" y="162" font-size="15" fill="#22c55e" fill-opacity="0.45">ス</text>
+<text x="409.0" y="180" font-size="15" fill="#22c55e" fill-opacity="0.50">テ</text>
+<text x="409.0" y="198" font-size="15" fill="#22c55e" fill-opacity="0.55">ニ</text>
+<text x="409.0" y="216" font-size="15" fill="#22c55e" fill-opacity="0.59">Z</text>
+<text x="409.0" y="234" font-size="15" fill="#22c55e" fill-opacity="0.64">カ</text>
+<text x="409.0" y="252" font-size="15" fill="#22c55e" fill-opacity="0.68">ノ</text>
+<text x="409.0" y="270" font-size="15" fill="#22c55e" fill-opacity="0.73">イ</text>
+<text x="409.0" y="288" font-size="15" fill="#22c55e" fill-opacity="0.77">&gt;</text>
+<text x="409.0" y="306" font-size="15" fill="#22c55e" fill-opacity="0.82">#</text>
+<text x="409.0" y="324" font-size="15" fill="#22c55e" fill-opacity="0.86">ツ</text>
+<text x="409.0" y="342" font-size="15" fill="#22c55e" fill-opacity="0.91">ノ</text>
+<text x="409.0" y="360" font-size="15" fill="#22c55e" fill-opacity="0.95">B</text>
+<text x="409.0" y="378" font-size="15" fill="#d1fae5" fill-opacity="1.00">タ</text>
+</g>
+<g class="col" style="animation-duration:9.38s;animation-delay:-1.70s" opacity="0.74">
+<text x="426.4" y="0" font-size="15" fill="#22c55e" fill-opacity="0.08">ネ</text>
+<text x="426.4" y="18" font-size="15" fill="#22c55e" fill-opacity="0.15">ヌ</text>
+<text x="426.4" y="36" font-size="15" fill="#22c55e" fill-opacity="0.23">&gt;</text>
+<text x="426.4" y="54" font-size="15" fill="#22c55e" fill-opacity="0.31">E</text>
+<text x="426.4" y="72" font-size="15" fill="#22c55e" fill-opacity="0.38">*</text>
+<text x="426.4" y="90" font-size="15" fill="#22c55e" fill-opacity="0.46">0</text>
+<text x="426.4" y="108" font-size="15" fill="#22c55e" fill-opacity="0.54">ア</text>
+<text x="426.4" y="126" font-size="15" fill="#22c55e" fill-opacity="0.62">ウ</text>
+<text x="426.4" y="144" font-size="15" fill="#22c55e" fill-opacity="0.69">E</text>
+<text x="426.4" y="162" font-size="15" fill="#22c55e" fill-opacity="0.77">0</text>
+<text x="426.4" y="180" font-size="15" fill="#22c55e" fill-opacity="0.85">1</text>
+<text x="426.4" y="198" font-size="15" fill="#22c55e" fill-opacity="0.92">ニ</text>
+<text x="426.4" y="216" font-size="15" fill="#d1fae5" fill-opacity="1.00">ア</text>
+</g>
+<g class="col" style="animation-duration:4.51s;animation-delay:-1.83s" opacity="0.54">
+<text x="444.5" y="0" font-size="15" fill="#22c55e" fill-opacity="0.06">キ</text>
+<text x="444.5" y="18" font-size="15" fill="#22c55e" fill-opacity="0.11">+</text>
+<text x="444.5" y="36" font-size="15" fill="#22c55e" fill-opacity="0.17">/</text>
+<text x="444.5" y="54" font-size="15" fill="#22c55e" fill-opacity="0.22">ア</text>
+<text x="444.5" y="72" font-size="15" fill="#22c55e" fill-opacity="0.28">&gt;</text>
+<text x="444.5" y="90" font-size="15" fill="#22c55e" fill-opacity="0.33">ノ</text>
+<text x="444.5" y="108" font-size="15" fill="#22c55e" fill-opacity="0.39">C</text>
+<text x="444.5" y="126" font-size="15" fill="#22c55e" fill-opacity="0.44">ノ</text>
+<text x="444.5" y="144" font-size="15" fill="#22c55e" fill-opacity="0.50">チ</text>
+<text x="444.5" y="162" font-size="15" fill="#22c55e" fill-opacity="0.56">ノ</text>
+<text x="444.5" y="180" font-size="15" fill="#22c55e" fill-opacity="0.61">チ</text>
+<text x="444.5" y="198" font-size="15" fill="#22c55e" fill-opacity="0.67">ノ</text>
+<text x="444.5" y="216" font-size="15" fill="#22c55e" fill-opacity="0.72">キ</text>
+<text x="444.5" y="234" font-size="15" fill="#22c55e" fill-opacity="0.78">オ</text>
+<text x="444.5" y="252" font-size="15" fill="#22c55e" fill-opacity="0.83">}</text>
+<text x="444.5" y="270" font-size="15" fill="#22c55e" fill-opacity="0.89">=</text>
+<text x="444.5" y="288" font-size="15" fill="#22c55e" fill-opacity="0.94">サ</text>
+<text x="444.5" y="306" font-size="15" fill="#d1fae5" fill-opacity="1.00">F</text>
+</g>
+<rect width="460" height="400" fill="#010a04" opacity=".35"/><ellipse class="glow" cx="210" cy="255" rx="170" ry="120" fill="url(#glow)"/>
+<path d="M40,300 L420,300 L440,330 L20,330 Z" fill="#06140b" stroke="#22c55e" stroke-opacity=".5"/><rect x="60" y="330" width="10" height="70" fill="#041009"/><rect x="390" y="330" width="10" height="70" fill="#041009"/>
+<path d="M138,202 L266,202 L256,290 L132,290 Z" fill="#0a1f12" stroke="#4ade80" stroke-width="1.5"/><g clip-path="url(#scr)"><rect x="130" y="200" width="140" height="92" fill="#020d06"/>
+<rect class="ln" x="150.0" y="214" width="34" height="4" rx="1.5" fill="#4ade80" style="animation-delay:0.00s"/>
+<rect class="ln" x="157.4" y="223" width="56" height="4" rx="1.5" fill="#86efac" style="animation-delay:0.32s"/>
+<rect class="ln" x="156.8" y="232" width="44" height="4" rx="1.5" fill="#22c55e" style="animation-delay:0.64s"/>
+<rect class="ln" x="164.2" y="241" width="30" height="4" rx="1.5" fill="#bbf7d0" style="animation-delay:0.96s"/>
+<rect class="ln" x="147.6" y="250" width="62" height="4" rx="1.5" fill="#4ade80" style="animation-delay:1.28s"/>
+<rect class="ln" x="155.0" y="259" width="40" height="4" rx="1.5" fill="#86efac" style="animation-delay:1.60s"/>
+<rect class="ln" x="146.4" y="268" width="22" height="4" rx="1.5" fill="#22c55e" style="animation-delay:1.92s"/>
+<rect class="ln" x="153.8" y="277" width="50" height="4" rx="1.5" fill="#4ade80" style="animation-delay:2.24s"/>
+</g><path d="M118,290 L272,290 L284,302 L106,302 Z" fill="#0b2415" stroke="#4ade80" stroke-width="1.2"/>
+<g class="breath"><path d="M268,300 C262,250 274,206 316,198 C360,192 384,226 386,262 C388,282 386,296 384,300 Z" fill="#03100a" stroke="#4ade80" stroke-opacity=".7" stroke-width="1.5"/><path d="M300,206 C292,176 300,150 326,146 C352,144 366,166 362,192 C360,204 352,210 340,212 C326,214 308,214 300,206 Z" fill="#03100a" stroke="#4ade80" stroke-opacity=".7" stroke-width="1.5"/><path d="M306,196 C306,176 316,162 330,162" fill="none" stroke="#4ade80" stroke-opacity=".35"/></g>
+<g class="hand"><path d="M290,232 C270,252 246,272 226,290 L238,296 C258,282 282,264 300,246 Z" fill="#03100a" stroke="#4ade80" stroke-opacity=".6"/><ellipse cx="228" cy="293" rx="9" ry="4" fill="#0b2415" stroke="#4ade80" stroke-opacity=".6"/></g>
+<g class="hand" style="animation-delay:.17s"><path d="M350,236 C336,262 300,282 270,294 L276,300 C312,290 346,270 362,248 Z" fill="#03100a" stroke="#4ade80" stroke-opacity=".6"/><ellipse cx="270" cy="297" rx="9" ry="4" fill="#0b2415" stroke="#4ade80" stroke-opacity=".6"/></g>
+<rect x="74" y="276" width="22" height="24" rx="3" fill="#06140b" stroke="#4ade80" stroke-opacity=".6"/><path d="M96,282 C106,282 106,294 96,294" fill="none" stroke="#4ade80" stroke-opacity=".6"/><path d="M80,270 C76,262 86,258 82,250 M90,270 C86,262 96,258 92,250" fill="none" stroke="#86efac" stroke-opacity=".5" class="glow"/>
+</g><rect x=".5" y=".5" width="459" height="399" rx="18" fill="none" stroke="#22c55e" stroke-opacity=".45"/></svg>
